@@ -1,0 +1,4 @@
+interface:
+  display_name: "JJ Workflow"
+  short_description: "Use Jujutsu for daily DVCS workflows"
+  default_prompt: "Use $jj-workflow to handle this repository with Jujutsu instead of Git."
